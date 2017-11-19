@@ -1,6 +1,6 @@
 **OVERALL DESCRIPTION**
 
-All java classes and interfaces are placed in the **com.naissur.sectionXX** packages. Configuration files (e.g. Spring context .xml files) are placed in the appropriate folder in the project root.
+All java classes and interfaces are placed in the **com.naissur.sectionXX** packages. Configuration files (e.g. Spring context .xml files) are placed in the appropriate folders in the project root.
 
 For example, classes of section 4 are placed in the **com.naissur.section04** package, and Spring container configuration file **applicationContext.xml** for this section is placed in the folder **/section04**.
 
