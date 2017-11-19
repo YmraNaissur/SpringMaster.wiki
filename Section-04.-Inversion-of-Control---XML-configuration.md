@@ -1,0 +1,1 @@
+**Section 04** describes what **IoC** is and gives a simple example of **IoC**, using Spring container configuration with XML file.
