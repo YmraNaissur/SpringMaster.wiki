@@ -9,3 +9,7 @@ For example, classes of section 4 are placed in the **com.naissur.section04** pa
 [Section 04. Inversion of Control - XML configuration](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section04)
 
 * Describes what **IoC** is and gives a simple example of **IoC**, using Spring container configuration with XML file.
+
+[Section 05. Spring Dependency Injection - XML Configuration](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section05)
+
+* Describes what is the **DI** and what types of the **DI** are most commonly used (_constructor_ and _setter_ injections). **DI** in this section is configured using XML config file.
