@@ -13,3 +13,6 @@ For example, classes of section 4 are placed in the **com.naissur.section04** pa
 [Section 05. Spring Dependency Injection - XML Configuration](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section05)
 
 * Describes what is the **DI** and what types of the **DI** are most commonly used (_constructor_ and _setter_ injections). **DI** in this section is configured using XML config file.
+
+[Section 06. Spring Bean Scopes and Lifecycle](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section06)
+* Describes different bean **scopes** and shows how you can control bean **lifecycle** by calling custom methods on initialization and destroying beans.
