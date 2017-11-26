@@ -16,3 +16,6 @@ For example, classes of section 4 are placed in the **com.naissur.section04** pa
 
 [Section 06. Spring Bean Scopes and Lifecycle](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section06)
 * Describes different bean **scopes** and shows how you can control bean **lifecycle** by calling custom methods on initialization and destroying beans.
+
+[Section 07. Spring Configuration with Java Annotations - Inversion of Control](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section07)
+* Describes how to implement **IoC** configuring **Spring** beans with Java annotations instead of XML configuration file.
