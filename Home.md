@@ -19,3 +19,7 @@ For example, classes of section 4 are placed in the **com.naissur.section04** pa
 
 [Section 07. Spring Configuration with Java Annotations - Inversion of Control](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section07)
 * Describes how to implement **IoC** configuring **Spring** beans with Java annotations instead of XML configuration file.
+
+[Section 08. Spring Configuration with Java Annotations - Dependency Injection](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section08)
+
+* Describes the **DI** with annotations instead of XML file. Covers the following topics: constructor, setter, method and field **injection** types; qualifiers to **inject** dependencies if there are more than one implementation of the required interface; **injection** of values from property files.
