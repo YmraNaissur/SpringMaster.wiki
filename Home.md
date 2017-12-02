@@ -23,3 +23,6 @@ For example, classes of section 4 are placed in the **com.naissur.section04** pa
 [Section 08. Spring Configuration with Java Annotations - Dependency Injection](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section08)
 
 * Describes the **DI** with annotations instead of XML file. Covers the following topics: constructor, setter, method and field **injection** types; qualifiers to **inject** dependencies if there are more than one implementation of the required interface; **injection** of values from property files.
+
+[Section 09. Spring Configuration with Java Annotations - Bean Scopes and Lifecycle Methods](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section09)
+* Describes how to configure **Spring bean scopes**, **initialization** and **destruction** methods using annotations.
