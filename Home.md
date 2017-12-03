@@ -26,3 +26,6 @@ For example, classes of section 4 are placed in the **com.naissur.section04** pa
 
 [Section 09. Spring Configuration with Java Annotations - Bean Scopes and Lifecycle Methods](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section09)
 * Describes how to configure **Spring bean scopes**, **initialization** and **destruction** methods using annotations.
+
+[Section 10. Spring Configuration with Java Code](https://github.com/YmraNaissur/SpringMaster/tree/master/SpringMaster/src/com/naissur/section10)
+* Describes how to configure **Spring beans** using Java code without **any** XML configuration files.
